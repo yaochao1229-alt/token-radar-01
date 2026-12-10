@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="dot" aria-hidden="true"></span><span class="brand-name">Token Radar</span><span class="brand-tag">pre-token · ranked by implied value</span></div>
+  <div class="top-meta" id="topMeta"></div>
+</header>
+<main>
+  <section class="hero">
+    <h1>Every protocol still waiting for its token, ranked by what that token could be worth.</h1>
+    <p class="lede" id="lede"></p>
+    <div class="stats" id="stats"></div>
+  </section>
+  <section class="model" id="model"></section>
+  <section class="controls" aria-label="Filter the board">
+    <label class="ctl">Search
+      <input id="q" type="search" placeholder="Name, category or chain" autocomplete="off">
+    </label>
+    <label class="ctl">Category
+      <select id="cat"><option value="">All categories</option></select>
+    </label>
+    <label class="ctl">Chain
+      <select id="chain"><option value="">All chains</option></select>
+    </label>
+    <fieldset class="ctl scope">
+      <legend>Scope</legend>
+      <span class="seg-row"><button type="button" data-scope="all" class="seg on">All</button><button type="button" data-scope="watchlist" class="seg">Watchlist</button><button type="button" data-scope="early" class="seg">Early</button></span>
+    </fieldset>
+    <div class="count" id="count"></div>
+  </section>
+  <section id="view" aria-live="polite"></section>
+  <section class="live" id="live"></section>
+  <footer id="foot"></footer>
+</main>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
